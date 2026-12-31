@@ -1,13 +1,13 @@
 # LinkmyArch
 
-Custom companion app linking **Arch Linux** and **Android** with full control.
+LinkmyArch pairs an Android device with an Arch Linux desktop to share notifications, battery information, and clipboard updates. The Android app connects to a Rust daemon over the local network.
 
 ## Structure
 - `arch-daemon/` — Rust background daemon (mDNS discovery, WebSocket server, QR pairing, device trust store).
 - `android-app/` — Kotlin/Jetpack Compose Android companion app (NsdManager discovery, WebSocket client, QR scanner).
-- `docs/protocol.md` — Wire protocol & pairing specification.
+- [Protocol reference](docs/protocol.md) describes discovery, pairing, and WebSocket message frames.
 
-## Phase 1–3 Demo Quickstart
+## Run the pairing demo
 
 ### 1. Run the Arch Linux Daemon
 ```bash
